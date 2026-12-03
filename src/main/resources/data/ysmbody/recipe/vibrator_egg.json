@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " P ",
+    "IRI",
+    " S "
+  ],
+  "key": {
+    "P": { "item": "minecraft:pink_dye" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone" },
+    "S": { "item": "minecraft:string" }
+  },
+  "result": {
+    "id": "ysmbody:vibrator_egg",
+    "count": 1
+  }
+}

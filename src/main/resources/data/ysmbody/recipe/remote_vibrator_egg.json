@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "PEP",
+    " R "
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "P": { "item": "minecraft:pink_dye" },
+    "E": { "item": "ysmbody:vibrator_egg" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": {
+    "id": "ysmbody:remote_vibrator_egg",
+    "count": 1
+  }
+}

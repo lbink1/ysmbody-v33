@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#minecraft:is_overworld",
+  "spawners": {
+    "type": "ysmbody:hollow_body",
+    "weight": 30,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

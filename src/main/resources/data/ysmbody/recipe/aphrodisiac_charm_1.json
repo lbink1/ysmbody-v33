@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    "PPP",
+    " S "
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_nugget" },
+    "P": { "item": "minecraft:paper" },
+    "S": { "item": "minecraft:pink_dye" }
+  },
+  "result": {
+    "id": "ysmbody:aphrodisiac_charm_1",
+    "count": 1
+  }
+}

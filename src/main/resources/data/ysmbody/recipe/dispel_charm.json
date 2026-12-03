@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "LPL",
+    " S "
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_nugget" },
+    "L": { "item": "minecraft:lapis_lazuli" },
+    "P": { "item": "minecraft:paper" },
+    "S": { "item": "minecraft:amethyst_shard" }
+  },
+  "result": {
+    "id": "ysmbody:dispel_charm",
+    "count": 1
+  }
+}
